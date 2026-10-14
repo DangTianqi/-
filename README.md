@@ -1,3 +1,5 @@
 可以自己配置python环境运行"温馨话语.py"
 
 也直接运行打包好的exe文件
+
+# ☀️ Daily Sunshine — 每天一句暖心话
